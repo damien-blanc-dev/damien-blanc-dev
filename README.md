@@ -17,36 +17,36 @@ Here are some ideas to get you started:
 
 # Damien Blanc
 
-Research engineer with a PhD in applied AI. I work on 3D data analysis — 
-segmentation, irregular geometry, rare structures — across medical imaging 
-and LiDAR point clouds.
+Research engineer, PhD in applied AI.
 
-Outside of that, I build things when something catches my attention.
-Sometimes it's a research question, sometimes it's just curiosity.
+Most of what I do involves computer vision: teaching models to understand 
+images, volumes, and 3D spaces. Medical imaging mostly, but I follow 
+whatever problem seems interesting at the time.
+
+I build side projects when something catches my attention. 
+Sometimes it's a gap I noticed at work. Sometimes it's just a problem 
+that seemed visually hard and I wanted to see if I could solve it.
 
 ## What I'm working on
 
 **[lidar-semantic-segmentation](https://github.com/damien-blanc-dev/lidar-semantic-segmentation)**  
-Deep learning benchmark for semantic segmentation of urban LiDAR point 
-clouds. PointNet++, RandLA-Net, PointTransformer — spatial error analysis, 
-predictive uncertainty, LAS export. 73.4% mIoU on Paris-Lille-3D.
+I wanted to run a proper benchmark on urban LiDAR segmentation, 
+not just reproduce numbers, but understand where models actually fail 
+spatially. 73.4% mIoU on Paris-Lille-3D.
 
 **[rugby-vision](https://github.com/damien-blanc-dev/rugby-vision)**  
-Player tracking in broadcast rugby footage, with identity persistence 
-through rucks and scrums — the moments where players fully occlude each 
-other and standard trackers lose track. YOLO v8 + ByteTrack + custom 
-re-identification using appearance and position cues.  
-No professional reason. I just wanted to solve something visually hard.
+Player tracking in broadcast rugby. The interesting part is the ruck: 
+everyone piles on, nobody is visible, and then they separate again. 
+Standard trackers just give up. I didn't want to.
 
-**[3d-medical-image-registration](https://github.com/damien-blanc-dev/3d-medical-image-registration)**  
-3D deformable registration for medical volumes.
+More things in progress. I'll push them when they're worth showing.
 
 ## Publications
 
-- *Digitalized organoids: 3D analysis pipeline* — **Nature Methods**, 2025  
-- *Automated 3D imaging of organoid cultures* — **Nature Methods**, 2022  
-- *Body composition evaluation on CT* — Frontiers in Nuclear Medicine, 2024  
-- *Pulmonary nodule classification on CT* — Diagnostic and Interventional Imaging, 2020
+- *Digitalized organoids: integrated pipeline for high-speed 3D analysis of organoid structures using multilevel segmentation and cellular topology.* — **Nature Methods**, 2025
+- *Automatic DL method for third lumbar selection and body composition evaluation on CT scans* — Frontiers in Nuclear Medicine, 2024  
+- *Automated 3D imaging of organoid cultures with phenotypic quantification* — **Nature Methods**, 2022  
+- *Artificial intelligence solution to classify pulmonary nodules on CT* — Diagnostic and Interventional Imaging, 2020
 
 ## Contact
 
